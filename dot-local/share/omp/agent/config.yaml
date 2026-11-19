@@ -170,7 +170,7 @@ presencePenalty: -1
 repetitionPenalty: -1
 textVerbosity: medium
 tier:
-  openai: none
+  openai: priority
   anthropic: none
   google: none
   subagent: inherit
