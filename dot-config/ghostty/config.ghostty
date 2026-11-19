@@ -1,4 +1,4 @@
-background-opacity = 0.8
+background-opacity = 0.95
 background-blur = macos-glass-clear
 
 font-family = "Maple Mono NFMono CN"
@@ -10,7 +10,7 @@ keybind = cmd+enter=unbind
 
 macos-non-native-fullscreen = visible-menu
 
-theme = "TokyoNight Night"
+theme = "TokyoNight"
 
 window-height = 36
 window-width = 120
