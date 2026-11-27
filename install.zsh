@@ -32,7 +32,7 @@ EOF
 if [[ "$OSTYPE" != darwin* ]] || [[ $(sysctl -n "hw.optional.arm64" &>/dev/null) != 1 ]]; then
 	print -P "%B%F{1}[ERROR] Ringo is for macOS only. Exiting...%f%b"
 	exit 1
-esac
+fi
 
 ringo_dir="${RINGO_DIR:-$HOME/.dots-ringo}"
 git clone --depth=1 "https://gitee.com/lancy69/dots-ringo.git" "$ringo_dir"
