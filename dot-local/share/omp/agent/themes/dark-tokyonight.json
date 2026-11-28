@@ -121,5 +121,8 @@
       "#a4daff",
       "lightBlue"
     ]
+  },
+  "symbols": {
+    "spinnerFrames": ["", "", "", "", "", ""]
   }
 }
