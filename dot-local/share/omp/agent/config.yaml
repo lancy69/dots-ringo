@@ -39,8 +39,8 @@ tui:
   reactions: true
   codexResetFireworks: true
   titleState: true
-  titleSpinner: braille
-  spinnerInterval: 0
+  titleSpinner: centered
+  spinnerInterval: 80
   hyperlinks: auto
   mouse: false
   tight: false
@@ -59,7 +59,7 @@ display:
   pinnedAgents: collapsed
   subagentLivePreview: false
   smoothStreaming: true
-  hideToolActivity: false
+  toolActivity: detailed
   showTokenUsage: true
   showTurnTime: true
   cacheMissMarker: false
