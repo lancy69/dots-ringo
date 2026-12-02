@@ -391,6 +391,10 @@ layout = "float"
 bundleId = "com.follow.clash"
 layout = "float"
 
+[[appRules]]
+bundleId = "so.libdb.dissent"
+layout = "float"
+
 [[hotkeys]]
 binding = "Unassigned"
 id = "toggleScratchpad.1"
