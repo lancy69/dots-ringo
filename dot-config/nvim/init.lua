@@ -442,6 +442,7 @@ require("mason-lspconfig").setup({
 		"jsonls",
 		"lua_ls",
 		"perlnavigator",
+		"ruby_lsp",
 		"ruff",
 		"tinymist",
 		"ts_ls",
