@@ -56,7 +56,7 @@ brew "yt-dlp"
 brew "zig"
 brew "zoxide"
 
-cask "chatgpt"
+# cask "chatgpt"
 cask "clash-verge-rev"
 cask "codex"
 cask "font-libertinus"
